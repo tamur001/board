@@ -1,0 +1,139 @@
+.gitinonore
+# =========================
+# Python
+# =========================
+pycache/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# Python version
+# =========================
+.python-version
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Packaging / Build
+# =========================
+build/
+dist/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+share/python-wheels/
+
+# =========================
+# Django
+# =========================
+*.log
+db.sqlite3                       
+db.sqlite3-journal               
+
+# User uploaded files
+media/                          # 사용자 업로드 (절대 Git ❌)
+
+# Collected static files (for deploy)
+static/                         # (직접 만든)
+staticfiles/                    # collectstatic 결과 (배포용 캐시)
+
+#=========================
+# Database (MariaDB 사용)
+#=========================
+# (로컬 DB 파일 없음 → 대신 dump만 관리 주의)
+*.sql
+*.sql.gz
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# DB credentials /Secret keys / certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# =========================
+# Nginx / Gunicorn / Server / Runtime
+# =========================
+# socket files
+*.sock
+
+# pid files
+*.pid
+
+# log files
+logs/
+*.log
+
+# Gunicorn
+gunicorn.log
+
+# systemd temp/runtime    서버 설정도 관리할 거면 제거하거나 선택적으로 관리
+*.service
+*.socket
+
+# =========================
+# OS files
+# =========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# =========================
+# Editor / IDE
+# =========================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# vim
+*.swp
+*.swo
+
+# =========================
+# Testing / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Type check / lint
+# =========================
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Virtual Machine, Docker (optional)
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+*.orig
