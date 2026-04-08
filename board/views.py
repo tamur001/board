@@ -1,3 +1,9 @@
-from django.shortcuts import render
+from django.shortcuts import render, get_object_or_404, redirect
 
-# Create your views here.
+from .models import Board
+
+def index(request):
+    return render(request, "board/index.html")
+
+def list(request):
+    return render(request, "board/list.html")
